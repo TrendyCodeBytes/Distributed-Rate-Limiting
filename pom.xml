@@ -30,22 +30,22 @@
 
     <dependencies>
         <!-- Bucket4j dependencies -->
-       <dependency>
-    <groupId>com.bucket4j</groupId>
-    <artifactId>bucket4j_jdk17-core</artifactId>
-    <version>8.16.0</version>
-</dependency>
+        <dependency>
+            <groupId>com.bucket4j</groupId>
+            <artifactId>bucket4j_jdk17-core</artifactId>
+            <version>8.16.0</version>
+        </dependency>
 
         <dependency>
-    <groupId>com.bucket4j</groupId>
-    <artifactId>bucket4j_jdk17-redis-common</artifactId>
-    <version>8.16.0</version>
-</dependency>
-<dependency>
-    <groupId>com.bucket4j</groupId>
-    <artifactId>bucket4j_jdk17-lettuce</artifactId>
-    <version>8.16.0</version>
-</dependency>
+            <groupId>com.bucket4j</groupId>
+            <artifactId>bucket4j_jdk17-redis-common</artifactId>
+            <version>8.16.0</version>
+        </dependency>
+        <dependency>
+            <groupId>com.bucket4j</groupId>
+            <artifactId>bucket4j_jdk17-lettuce</artifactId>
+            <version>8.16.0</version>
+        </dependency>
 
         <!-- Spring Boot Web & Redis -->
         <dependency>
