@@ -1,3 +1,5 @@
+<img width="1440" height="900" alt="Screenshot 2026-01-07 at 3 52 07 PM" src="https://github.com/user-attachments/assets/33d1b1ff-7635-414f-987c-a711c3fae418" />
+
 🚦 Distributed Rate Limiting in Spring Boot using Bucket4j & Redis (Java 17)
 
 This project demonstrates a production-ready distributed rate limiting implementation in Spring Boot using Bucket4j and Redis.
@@ -62,10 +64,15 @@ Docker (for Redis)
 
 📂 Project Structure
 src/main/java/com/example/demo
+
 ├── RateLimitConfig.java        # Redis & ProxyManager configuration
+
 ├── RateLimitService.java       # Bucket configuration (capacity & refill)
+
 ├── RateLimitInterceptor.java  # Request interception & enforcement
+
 ├── WebConfig.java              # Interceptor registration
+
 ├── TestController.java         # Sample API endpoint
 
 ⚙️ Rate Limit Configuration
